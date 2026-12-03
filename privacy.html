@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PunchSlate — Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f2f2f7;
+        --card: #ffffff;
+        --text: #000000;
+        --sub: #5b5b60;
+        --accent: #007aff;
+        --border: rgba(60, 60, 67, 0.16);
+        --pill: rgba(0, 122, 255, 0.12);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #000000;
+          --card: #1c1c1e;
+          --text: #ffffff;
+          --sub: #9c9ca4;
+          --accent: #0a84ff;
+          --border: #3a3a3c;
+          --pill: rgba(10, 132, 255, 0.18);
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        padding: 36px 20px;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 28px;
+      }
+      nav {
+        margin-bottom: 18px;
+        font-size: 14px;
+      }
+      nav a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--pill);
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 16px;
+      }
+      h2 {
+        margin: 26px 0 10px;
+        font-size: 19px;
+      }
+      p,
+      li {
+        color: var(--sub);
+      }
+      ul {
+        padding-left: 20px;
+      }
+      a {
+        color: var(--accent);
+      }
+      .summary-grid {
+        display: grid;
+        gap: 12px;
+        margin-top: 16px;
+      }
+      .summary-card {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+      }
+      .summary-card strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .footer {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        font-size: 14px;
+        color: var(--sub);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav><a href="./index.html">← Back to Legal &amp; Support</a></nav>
+      <h1>Privacy Policy</h1>
+      <div class="badge">App Store Privacy Label: Data Not Collected</div>
+      <p>
+        Effective Date: December 3, 2026 · App: <strong>PunchSlate</strong> (iOS &amp; iPadOS)
+      </p>
+
+      <h2>1. 100% Offline Architecture &amp; Zero Data Collection</h2>
+      <p>
+        PunchSlate is built as an offline-first site inspection utility. The app does not require an
+        account, does not operate developer-hosted servers, and contains zero third-party analytics,
+        crash-reporting, or advertising SDKs.
+      </p>
+      <ul>
+        <li>
+          <strong>Privacy Manifest Declaration:</strong> <code>NSPrivacyTracking</code> is set to
+          <code>false</code> and <code>NSPrivacyCollectedDataTypes</code> is empty (no user data is
+          collected or linked to your identity).
+        </li>
+        <li>
+          <strong>On-Device Storage Only:</strong> Inspection projects, snag logs, photo markup
+          annotations, inspector signatures, company header branding, generated PDF reports, and
+          offline ZIP project backups remain strictly inside your device's local app sandbox until
+          you choose to export or delete them.
+        </li>
+      </ul>
+
+      <h2>2. Photos &amp; System Permissions</h2>
+      <p>
+        PunchSlate requests only the minimum system access required to attach site evidence photos:
+      </p>
+      <ul>
+        <li>
+          <strong>Photo Library (<code>NSPhotoLibraryUsageDescription</code>):</strong> Used only
+          when you tap to attach site photos via the iOS system photo picker (PHPicker). All
+          selected images are copied and processed locally on your device.
+        </li>
+        <li>
+          <strong>Camera &amp; Microphone Disabled:</strong> Camera and microphone permissions are
+          explicitly disabled in the native app build configuration.
+        </li>
+        <li>
+          <strong>Files &amp; Share Sheet:</strong> Exporting PDF reports or Pro ZIP backups uses the
+          standard iOS Files / Share Sheet workflow under your direct action.
+        </li>
+      </ul>
+
+      <h2>3. In-App Purchases (Apple StoreKit 2)</h2>
+      <p>
+        All purchases and restorations for PunchSlate Pro (Lifetime and Annual plans) are processed
+        directly by Apple Inc. through StoreKit 2. The developer never receives or stores your
+        credit card details, billing address, or Apple Account credentials.
+      </p>
+
+      <h2>4. Regional Privacy Commitments</h2>
+      <p>
+        Because PunchSlate does not collect, transmit, or sell personal data across the markets
+        where it is distributed (including the United States under CCPA/CPRA, the United Kingdom
+        under UK GDPR, Japan under APPI, Australia under the Privacy Act, Canada under PIPEDA, and
+        Taiwan under PDPA), there is no personal data retained on developer servers to access,
+        export, or delete. You retain complete control over your inspection records directly on your
+        iPhone or iPad.
+      </p>
+
+      <h2>5. Multilingual Summary (日本語 / 繁體中文 / Español)</h2>
+      <div class="summary-grid">
+        <div class="summary-card">
+          <strong>日本語（プライバシーポリシー概要）</strong>
+          <p style="margin: 0">
+            PunchSlate
+            は完全オフラインで動作します。アカウント登録や外部サーバー送信は一切なく、広告・解析
+            SDK も含みません。現場記録、写真注釈、署名、PDF
+            および ZIP バックアップはすべて端末内にのみ保存されます。写真ライブラリ権限はユーザーが写真を選択した際のみ使用し、カメラ・マイク権限は無効化されています。課金・復元は Apple StoreKit 2 により直接処理されます。
+          </p>
+        </div>
+        <div class="summary-card">
+          <strong>繁體中文（隱私權政策摘要）</strong>
+          <p style="margin: 0">
+            PunchSlate 採用 100% 離線架構，無需註冊帳號、不設開發者伺服器，亦不含任何第三方追蹤或廣告 SDK。您的專案清單、缺失紀錄、照片標註、手寫簽名、PDF 報告與 ZIP 備份均僅保存於本機裝置沙盒中。相機與麥克風權限已於原生設定關閉，僅在您選取現場照片時透過 iOS 系統相簿選擇器讀取圖片。內購與恢復購買由 Apple StoreKit 2 直接處理。
+          </p>
+        </div>
+        <div class="summary-card">
+          <strong>Español (Resumen de Privacidad)</strong>
+          <p style="margin: 0">
+            PunchSlate funciona 100% sin conexión. No requiere cuenta, no opera servidores propios
+            ni incluye SDKs de análisis o publicidad. Sus proyectos, registros de incidencias,
+            anotaciones en fotos, firmas, reportes PDF y copias ZIP permanecen únicamente en su
+            dispositivo. El acceso a cámara y micrófono está desactivado; solo se accede a las
+            fotos que usted selecciona mediante el selector del sistema iOS. Los pagos se procesan
+            directamente mediante Apple StoreKit 2.
+          </p>
+        </div>
+      </div>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy questions or compliance inquiries, email
+        <a href="mailto:quannengjiaoshou@gmail.com">quannengjiaoshou@gmail.com</a>.
+      </p>
+
+      <div class="footer">
+        <a href="./index.html">Legal Home</a> · <a href="./terms.html">Terms of Use</a> ·
+        <a href="./support.html">Support</a> · <a href="./tokushoho.html">特定商取引法に基づく表記</a>
+      </div>
+    </main>
+  </body>
+</html>
