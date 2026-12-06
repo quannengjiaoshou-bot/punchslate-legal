@@ -3,25 +3,125 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PunchSlate — Legal &amp; Support</title>
+    <title>PunchSlate — Offline Site Audit, Snag List &amp; PDF Report App for iOS</title>
+    <meta
+      name="description"
+      content="100% offline punch list, snag photo markup, and branded A4/Letter PDF report generator for iPhone &amp; iPad. No account, no cloud seat fees—your subcontractors just receive the PDF."
+    />
+    <meta property="og:title" content="PunchSlate — Offline Punch List &amp; Site Audit PDF (iOS)" />
+    <meta
+      property="og:description"
+      content="Snap site defects offline, draw zero-offset red circles &amp; arrows, and share A4/Letter PDF reports with custom header &amp; signature. No login, no per-seat cloud tax."
+    />
+    <meta property="og:type" content="website" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "PunchSlate: Site Audit & PDF",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Construction & Home Inspection Utility",
+            "operatingSystem": "iOS 16.4+, iPadOS 16.4+",
+            "inLanguage": ["en", "ja", "zh-Hant", "es"],
+            "downloadUrl": "https://apps.apple.com/app/id6842805401",
+            "description": "100% offline punch list, site inspection, snag photo annotation, and A4/Letter PDF report generator for contractors, home inspectors, architects, and surveyors. Zero developer servers, zero accounts, and zero per-seat cloud fees.",
+            "featureList": [
+              "100% offline punch list & snag logging underground without cell signal",
+              "Optional on-device camera capture or iOS PHPicker photo library import",
+              "Vector red circle and directional arrow markup synced cleanly to PDF export",
+              "Open items summary grouped by trade or assignee, revision numbering (Rev #), and photo timestamps",
+              "A4 & US Letter PDF export with optional company header, inspector sign-off signature, and offline ZIP backup",
+              "Private rolling 3-slot on-device auto-snapshots for accidental deletion recovery"
+            ],
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Free Tier",
+                "price": "0",
+                "priceCurrency": "USD",
+                "description": "1 active project (plus unlimited Demo), unlimited punch items, 2 photos per issue, unlimited PDF exports with subtle footer credit"
+              },
+              {
+                "@type": "Offer",
+                "name": "PunchSlate Pro Annual",
+                "price": "24.99",
+                "priceCurrency": "USD",
+                "description": "Unlimited projects, 4 Before/After photos per issue, unwatermarked custom-branded PDFs with hand-drawn signature, and offline ZIP backups"
+              },
+              {
+                "@type": "Offer",
+                "name": "PunchSlate Pro Lifetime",
+                "price": "49.99",
+                "priceCurrency": "USD",
+                "description": "One-time purchase with all PunchSlate Pro features unlocked permanently and no recurring subscription"
+              }
+            ],
+            "author": {
+              "@type": "Person",
+              "name": "PunchSlate Developer",
+              "email": "mailto:quannengjiaoshou@gmail.com"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is the best offline iOS punch list app without per-seat cloud subscriptions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "PunchSlate is built specifically for independent contractors, site supervisors, and home inspectors who want a fast 100% offline punch list app with zero mandatory login, zero per-seat cloud fees, and both one-time Lifetime ($49.99 USD) and Annual ($24.99/yr USD) Pro options. Subcontractors never need to install an app—they simply receive your A4 or Letter PDF."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does PunchSlate work in underground basements with zero network signal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. PunchSlate operates with zero backend servers and stores every project, annotated site photo, signature, automatic recovery snapshot, and PDF locally on your iPhone or iPad."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is included for free vs PunchSlate Pro?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Free tier includes 1 active non-demo project (plus the built-in Demo), unlimited punch items, up to 2 photos per issue, and unlimited PDF exports with a subtle footer credit. PunchSlate Pro unlocks unlimited active projects, up to 4 Before/After photos per issue, unwatermarked PDFs with custom company header and handwritten sign-off, and offline ZIP backup/restore."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <style>
       :root {
         color-scheme: light dark;
         --bg: #f2f2f7;
         --card: #ffffff;
-        --text: #000000;
-        --sub: #5b5b60;
+        --card-alt: #f8fafc;
+        --text: #0f172a;
+        --sub: #475569;
         --accent: #007aff;
-        --border: rgba(60, 60, 67, 0.16);
+        --accent-soft: #eff6ff;
+        --success: #047857;
+        --success-bg: #ecfdf5;
+        --border: rgba(15, 23, 42, 0.12);
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #000000;
-          --card: #1c1c1e;
-          --text: #ffffff;
-          --sub: #9c9ca4;
+          --bg: #0b1120;
+          --card: #161f33;
+          --card-alt: #1e293b;
+          --text: #f8fafc;
+          --sub: #cbd5e1;
           --accent: #0a84ff;
-          --border: #3a3a3c;
+          --accent-soft: rgba(10, 132, 255, 0.16);
+          --success: #34d399;
+          --success-bg: rgba(16, 185, 129, 0.15);
+          --border: rgba(148, 163, 184, 0.22);
         }
       }
       * {
@@ -29,72 +129,295 @@
       }
       body {
         margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Microsoft JhengHei", sans-serif;
         background: var(--bg);
         color: var(--text);
-        padding: 40px 20px;
+        line-height: 1.6;
+        padding: 32px 18px 56px;
       }
-      main {
-        max-width: 660px;
+      .wrap {
+        max-width: 920px;
         margin: 0 auto;
+        display: grid;
+        gap: 20px;
+      }
+      .card {
         background: var(--card);
         border: 1px solid var(--border);
-        border-radius: 16px;
+        border-radius: 18px;
         padding: 28px;
       }
-      h1 {
-        margin: 0 0 8px;
-        font-size: 28px;
+      .hero {
+        padding: 34px 28px;
       }
-      p {
+      .pill {
+        display: inline-block;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 12.5px;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 32px;
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        margin: 0 0 22px;
+        font-size: 17px;
         color: var(--sub);
-        line-height: 1.6;
-        margin: 0 0 24px;
+        max-width: 70ch;
+      }
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+      }
+      .btn-primary {
+        display: inline-block;
+        background: var(--accent);
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 15px;
+        padding: 12px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+      }
+      .btn-outline {
+        display: inline-block;
+        border: 1px solid var(--border);
+        color: var(--text);
+        font-weight: 600;
+        font-size: 14.5px;
+        padding: 11px 18px;
+        border-radius: 12px;
+        text-decoration: none;
+      }
+      h2 {
+        margin: 0 0 14px;
+        font-size: 21px;
+        letter-spacing: -0.01em;
+      }
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 14px;
+      }
+      .feature-box {
+        background: var(--card-alt);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px;
+      }
+      .feature-box h3 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+      .feature-box p,
+      .muted {
+        margin: 0;
+        font-size: 14.5px;
+        color: var(--sub);
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 14px;
+      }
+      .price-box {
+        background: var(--card-alt);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 20px;
+      }
+      .price-box.pro {
+        border: 2px solid var(--accent);
+      }
+      .price-tag {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--success);
+        background: var(--success-bg);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 8px;
+      }
+      .price-box ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+        color: var(--sub);
+        font-size: 14.5px;
+      }
+      .faq-list {
+        display: grid;
+        gap: 14px;
+      }
+      .faq-item {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 12px;
+      }
+      .faq-item:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+      .faq-item h3 {
+        margin: 0 0 4px;
+        font-size: 15.5px;
       }
       .links {
         display: grid;
-        gap: 12px;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 10px;
       }
-      a {
+      .doc-link {
         display: block;
-        padding: 14px 16px;
+        padding: 13px 15px;
         border-radius: 12px;
         border: 1px solid var(--border);
+        background: var(--card-alt);
         color: var(--accent);
         font-weight: 600;
+        font-size: 14px;
         text-decoration: none;
       }
       .footer {
-        margin-top: 24px;
-        padding-top: 16px;
+        margin-top: 18px;
+        padding-top: 14px;
         border-top: 1px solid var(--border);
-        font-size: 14px;
+        font-size: 13.5px;
         color: var(--sub);
       }
       .footer a {
-        display: inline;
-        padding: 0;
-        border: 0;
-        font-weight: 500;
+        color: var(--accent);
       }
     </style>
   </head>
   <body>
-    <main>
-      <h1>PunchSlate Legal &amp; Support</h1>
-      <p>
-        100% On-Device Construction &amp; Site Audit Punch List, Snag Photo Markup, and Branded PDF
-        Reports for iPhone &amp; iPad. Zero servers, zero accounts, zero tracking.
-      </p>
-      <div class="links">
-        <a href="./privacy.html">Privacy Policy (100% Offline &amp; Zero Data Collection) →</a>
-        <a href="./terms.html">Terms of Use (Apple Standard EULA) &amp; Pro Plans →</a>
-        <a href="./support.html">Support &amp; FAQ (Restore Pro, Subscriptions, ZIP Backup) →</a>
-        <a href="./tokushoho.html">特定商取引法に基づく表記（日本 / Japan Statutory Notice）→</a>
-      </div>
-      <div class="footer">
-        Developer Contact: <a href="mailto:quannengjiaoshou@gmail.com">quannengjiaoshou@gmail.com</a>
-      </div>
+    <main class="wrap">
+      <section class="card hero">
+        <div class="pill">100% OFFLINE · ZERO LOGIN · ZERO SEAT FEES</div>
+        <h1>Punch List &amp; Site Audit PDFs — Built for the Field, Not Cloud Subscriptions</h1>
+        <p class="lead">
+          Walk underground basements or active job sites, snap or pick snag photos, circle defects
+          with zero-offset vector arrows, and export clean A4 or US Letter PDFs in seconds.
+          <strong>Your subcontractors never need an app or account—just send the PDF.</strong>
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://apps.apple.com/app/id6842805401">
+            Download for iPhone &amp; iPad
+          </a>
+          <a class="btn-outline" href="#pricing">Compare Free vs Pro</a>
+          <a class="btn-outline" href="./support.html">Support &amp; FAQ</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Why Contractors, Inspectors &amp; Surveyors Switch to PunchSlate</h2>
+        <div class="grid-3">
+          <div class="feature-box">
+            <h3>1. True Underground Offline</h3>
+            <p>
+              No sign-in wall, no Wi-Fi spinner, and no lost progress in basements. Automatic
+              3-slot local recovery snapshots protect every edit on-device.
+            </p>
+          </div>
+          <div class="feature-box">
+            <h3>2. Fast Photo &amp; Vector Markup</h3>
+            <p>
+              Optional one-tap camera capture or PHPicker library import. Draw crisp orange-red
+              circles and directional arrows that stay aligned on export.
+            </p>
+          </div>
+          <div class="feature-box">
+            <h3>3. Deliverable-Grade PDFs</h3>
+            <p>
+              First-page KPI &amp; open-by-trade summary, revision number (Rev #), timestamps,
+              Before/After comparisons, custom company header &amp; inspector signature.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="pricing">
+        <h2>Simple, Honest Pricing — Pay Once or Annually</h2>
+        <p class="muted" style="margin-bottom: 14px">
+          Exact localized taxes and currency are shown by Apple StoreKit inside the App Store sheet
+          before you confirm.
+        </p>
+        <div class="grid-2">
+          <div class="price-box">
+            <div class="price-tag">FREE FOREVER · NO TRIAL TRAPS</div>
+            <h3 style="margin: 0">PunchSlate Free</h3>
+            <ul>
+              <li>1 active project + unlimited built-in Demo walkthrough</li>
+              <li>Unlimited snag items per project</li>
+              <li>2 site photos per issue (Before &amp; After)</li>
+              <li>Unlimited A4 / Letter PDF exports (with subtle footer credit)</li>
+            </ul>
+          </div>
+          <div class="price-box pro">
+            <div class="price-tag">OWN IT ($49.99 USD ONCE) OR $24.99/YR</div>
+            <h3 style="margin: 0">PunchSlate Pro</h3>
+            <ul>
+              <li>Unlimited active job-site projects &amp; snag items</li>
+              <li>Up to 4 Before / After / Detail photos per issue</li>
+              <li>Unwatermarked PDFs with custom company header &amp; handwritten sign-off</li>
+              <li>One-tap portable offline ZIP project backup &amp; iPhone/iPad restore</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Do subcontractors or clients need an account to view my punch list?</h3>
+            <p class="muted">
+              No. Unlike team SaaS platforms that charge per seat, PunchSlate exports clean
+              structured PDFs organized by priority and trade so subcontractors can read and act
+              immediately via WhatsApp, email, or AirDrop.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Where are my site photos, signatures, and client addresses stored?</h3>
+            <p class="muted">
+              Exclusively inside your iPhone or iPad local sandbox. PunchSlate runs zero backend
+              servers and collects zero personal or telemetry data. Camera permission is completely
+              optional and only requested if you choose direct capture.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Multilingual Summary · 日本語 · 繁體中文 · Español</h3>
+            <p class="muted">
+              <strong>日本語:</strong> 完全オフライン現場点検・赤入れ写真報告書PDFアプリ（買い切り永久版・年額プラン対応）。<br />
+              <strong>繁體中文：</strong>專為驗屋師、監造與工地主任打造的 100% 離線缺失清單與交付級 PDF 報告工具（支援一次性買斷）。<br />
+              <strong>Español:</strong> Lista de defectos e informes PDF Carta/A4 100% sin conexión ni cuotas por usuario.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Legal, Compliance &amp; Support</h2>
+        <div class="links">
+          <a class="doc-link" href="./privacy.html">Privacy Policy (Zero Data Collection) →</a>
+          <a class="doc-link" href="./terms.html">Terms of Use (Apple EULA) &amp; Pro →</a>
+          <a class="doc-link" href="./support.html">Support, Restore &amp; ZIP FAQ →</a>
+          <a class="doc-link" href="./tokushoho.html">特定商取引法に基づく表記（日本）→</a>
+        </div>
+        <div class="footer">
+          PunchSlate iOS (Universal iPhone &amp; iPad) · Direct Support:
+          <a href="mailto:quannengjiaoshou@gmail.com">quannengjiaoshou@gmail.com</a>
+        </div>
+      </section>
     </main>
   </body>
 </html>
