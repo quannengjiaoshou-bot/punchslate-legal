@@ -145,8 +145,10 @@
           selected images are copied and processed locally on your device.
         </li>
         <li>
-          <strong>Camera &amp; Microphone Disabled:</strong> Camera and microphone permissions are
-          explicitly disabled in the native app build configuration.
+          <strong>Optional Camera (<code>NSCameraUsageDescription</code>):</strong> Requested only
+          if you tap <em>Take Photo</em> to capture site defects directly inside an offline project.
+          If denied, you can continue attaching photos via PHPicker. Microphone permissions remain
+          explicitly disabled.
         </li>
         <li>
           <strong>Files &amp; Share Sheet:</strong> Exporting PDF reports or Pro ZIP backups uses the
@@ -179,13 +181,13 @@
             PunchSlate
             は完全オフラインで動作します。アカウント登録や外部サーバー送信は一切なく、広告・解析
             SDK も含みません。現場記録、写真注釈、署名、PDF
-            および ZIP バックアップはすべて端末内にのみ保存されます。写真ライブラリ権限はユーザーが写真を選択した際のみ使用し、カメラ・マイク権限は無効化されています。課金・復元は Apple StoreKit 2 により直接処理されます。
+            および ZIP バックアップはすべて端末内にのみ保存されます。写真ライブラリまたは任意のカメラ撮影（「撮影」時のみ権限要求）はいずれも端末内で完結し、マイク権限は無効化されています。課金・復元は Apple StoreKit 2 により直接処理されます。
           </p>
         </div>
         <div class="summary-card">
           <strong>繁體中文（隱私權政策摘要）</strong>
           <p style="margin: 0">
-            PunchSlate 採用 100% 離線架構，無需註冊帳號、不設開發者伺服器，亦不含任何第三方追蹤或廣告 SDK。您的專案清單、缺失紀錄、照片標註、手寫簽名、PDF 報告與 ZIP 備份均僅保存於本機裝置沙盒中。相機與麥克風權限已於原生設定關閉，僅在您選取現場照片時透過 iOS 系統相簿選擇器讀取圖片。內購與恢復購買由 Apple StoreKit 2 直接處理。
+            PunchSlate 採用 100% 離線架構，無需註冊帳號、不設開發者伺服器，亦不含任何第三方追蹤或廣告 SDK。您的專案清單、缺失紀錄、照片標註、手寫簽名、PDF 報告與 ZIP 備份均僅保存於本機裝置沙盒中。僅於選取相簿照片（PHPicker）或點擊選用「拍照」（僅點擊時請求相機權限）時處理現場影像並保存於本機；麥克風權限維持原生關閉。內購與恢復購買由 Apple StoreKit 2 直接處理。
           </p>
         </div>
         <div class="summary-card">
@@ -194,9 +196,9 @@
             PunchSlate funciona 100% sin conexión. No requiere cuenta, no opera servidores propios
             ni incluye SDKs de análisis o publicidad. Sus proyectos, registros de incidencias,
             anotaciones en fotos, firmas, reportes PDF y copias ZIP permanecen únicamente en su
-            dispositivo. El acceso a cámara y micrófono está desactivado; solo se accede a las
-            fotos que usted selecciona mediante el selector del sistema iOS. Los pagos se procesan
-            directamente mediante Apple StoreKit 2.
+            dispositivo. Puede usar el selector del sistema iOS (PHPicker) o la cámara opcional del
+            dispositivo (solicitada solo al pulsar Tomar foto); el micrófono está desactivado. Los
+            pagos se procesan directamente mediante Apple StoreKit 2.
           </p>
         </div>
       </div>

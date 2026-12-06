@@ -138,13 +138,13 @@
       </div>
 
       <div class="faq-item">
-        <h3>4. Why does PunchSlate work offline and why are camera/mic permissions disabled?</h3>
+        <h3>4. How does PunchSlate work offline and handle photo/camera permissions?</h3>
         <p>
           Basements, concrete cores, and remote job sites often have no cellular signal. PunchSlate
           stores all project records locally on-device and builds PDFs locally so reports never fail
-          due to network drops. To keep permissions minimal, PunchSlate uses the iOS system photo
-          picker for existing site images and intentionally disables camera and microphone
-          entitlements.
+          due to network drops. You can choose existing photos via the iOS system picker (PHPicker)
+          or use the optional on-device camera button (requested only if tapped); microphone access
+          remains disabled, and no photos ever leave your device.
         </p>
       </div>
 
